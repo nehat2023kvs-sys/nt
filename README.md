@@ -1,2 +1,2 @@
 # nt
-activity simulation of life processes
+activity simulation of life processes.
