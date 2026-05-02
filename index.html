@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BioSim - Interactive Biology Learning</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Outfit:wght@500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="app">
+        <!-- Header -->
+        <header>
+            <div class="logo">
+                <span class="icon">🔬</span>
+                <h1>BioSim</h1>
+            </div>
+            <p>Class 10 Interactive Biology Simulations</p>
+            <button id="back-btn" class="hidden">← Back to Dashboard</button>
+        </header>
+
+        <!-- Main Content Area -->
+        <main>
+            <!-- Dashboard View -->
+            <div id="dashboard" class="view active">
+                <div class="card-grid">
+                    <div class="sim-card" data-sim="stomata">
+                        <div class="card-icon">🍃</div>
+                        <h3>Stomata Observation</h3>
+                        <p>Observe guard cells open and close with water flow.</p>
+                    </div>
+                    <div class="sim-card" data-sim="breathing-rate">
+                        <div class="card-icon">🫁</div>
+                        <h3>Breathing Rate Test</h3>
+                        <p>Calculate and visualize your breathing rate per minute.</p>
+                    </div>
+                    <div class="sim-card" data-sim="digestive">
+                        <div class="card-icon">🍽️</div>
+                        <h3>Digestive System Labeling</h3>
+                        <p>Drag and drop to label the parts of the human digestive tract.</p>
+                    </div>
+                    <div class="sim-card" data-sim="blood-flow">
+                        <div class="card-icon">🫀</div>
+                        <h3>Blood Flow & Heart</h3>
+                        <p>Visualize double circulation and the movement of oxygenated blood.</p>
+                    </div>
+                    <div class="sim-card" data-sim="iodine-test">
+                        <div class="card-icon">🧪</div>
+                        <h3>Iodine Starch Test</h3>
+                        <p>Perform the classic starch test on a leaf virtually.</p>
+                    </div>
+                    <div class="sim-card" data-sim="co2-test">
+                        <div class="card-icon">💨</div>
+                        <h3>CO2 Breathing Test</h3>
+                        <p>Test exhaled air with lime water to confirm carbon dioxide.</p>
+                    </div>
+                    <div class="sim-card" data-sim="respiration-chart">
+                        <div class="card-icon">📊</div>
+                        <h3>Respiration Pathways</h3>
+                        <p>Interactive chart of aerobic and anaerobic respiration.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Simulation Views Container -->
+            <div id="simulation-container" class="view">
+                <!-- Content will be injected here by app.js -->
+            </div>
+        </main>
+    </div>
+    
+    <script src="app.js"></script>
+</body>
+</html>
